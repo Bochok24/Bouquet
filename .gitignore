@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Local downloads / caches
+*.tmp
+
+# MediaPipe model is auto-downloaded by ensure_model_file()
+hand_landmarker.task
+
+# Don’t publish personal/copyrighted audio by accident
+*.mp3
